@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "timezone": "Atlantic/Canary",
-  "generated_at": "2026-12-14T02:04:43+00:00",
+  "generated_at": "2026-12-14T17:48:56+00:00",
   "feed_version": "6885141aa5162d0e",
-  "schedule_version": "7edba0e006b98ee3",
-  "schedule_generated_at": "2026-12-14T02:04:43+00:00",
+  "schedule_version": "fb01757e64abf8c5",
+  "schedule_generated_at": "2026-12-14T17:48:56+00:00",
   "schedule_valid_from": "2026-12-14T00:00:00+00:00",
   "schedule_valid_until": "2026-12-21T00:00:00+00:00",
   "feed_url": "https://data.archipielagovivo.org/tv/feed.json",
