@@ -3,7 +3,7 @@
   "timezone": "Atlantic/Canary",
   "valid_from": "2026-12-23T00:00:00+00:00",
   "valid_until": "2026-12-30T00:00:00+00:00",
-  "source_feed_generated_at": "2026-12-23T18:02:40.058Z",
+  "source_feed_generated_at": "2026-12-23T23:21:42.517Z",
   "default_channel_id": "general",
   "channels": [
     {
@@ -53207,6 +53207,6 @@
       }
     ]
   },
-  "generated_at": "2026-12-23T18:02:40+00:00",
-  "schedule_version": "184808c95dbcfb01"
+  "generated_at": "2026-12-23T23:21:43+00:00",
+  "schedule_version": "754e175bd9423af5"
 }
