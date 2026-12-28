@@ -77,6 +77,21 @@ jobs:
             (.tv_config.valid == true)
           ' "$FILE" >/dev/null
 
+      - name: Add verified video presentations
+        shell: bash
+        env:
+          # La clave es pública: solo permite leer lo que ya es público.
+          ITEMS_API_URL: "https://bfgcnbqjlgwnepbtxpdk.supabase.co"
+          ITEMS_API_KEY: "sb_publishable_Iws1vCxP4I0qXSQhkMdElQ_wXD4DauW"
+          # Mapa al que lleva el QR de cada ficha.
+          ITEMS_MAP_URL: "https://archipielagovivo.github.io/archipielagovivo-app/map/?id="
+        run: |
+          set -euo pipefail
+
+          node scripts/add-item-videos.js \
+            --feed .tmp/tv/new/feed.json \
+            --previous tv/feed.json
+
       - name: Compile TV schedule and editorial statistics
         shell: bash
         env:

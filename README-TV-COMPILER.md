@@ -4,7 +4,7 @@ Este módulo mueve la resolución de parrilla fuera del navegador.
 
 ## Salidas públicas
 
-- `/tv/feed.json`: export original.
+- `/tv/feed.json`: export original más las videopresentaciones de las fichas verificadas.
 - `/tv/schedule.json`: parrilla compilada con horizonte móvil de 7 días.
 - `/tv/catalog-stats.json`: diagnóstico editorial por programa, canal y vídeo.
 - `/tv/manifest.json`: versiones y URLs que consulta la TV.
@@ -34,6 +34,19 @@ Para cada vídeo calcula:
 Los vídeos se deduplican editorialmente por `youtube_id` dentro de cada programa.
 Las emisiones se identifican mediante `airing_id`, de modo que un bloque global que
 interrumpe un vídeo y luego lo reanuda no se contabiliza como dos reproducciones.
+
+## Videopresentaciones de las fichas
+
+`scripts/add-item-videos.js` añade al programa `archipielago-vivo` los vídeos
+de las fichas verificadas, antes de compilar. Canales, programas, parrilla y el
+resto del catálogo no cambian. Los vídeos nuevos entran en los bloques de
+novedades durante 72 horas y después en la rotación de presentaciones.
+
+- Si un vídeo o una ficha ya están en la hoja, manda la hoja.
+- Si la base de datos no responde, se conservan los vídeos de la última vez.
+- Si un vídeo se borra o deja de poder insertarse, no se programa y el workflow avisa.
+
+Pruebas: `node --test test/*.test.js`
 
 ## Compilación manual
 
