@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T12:49:36.788Z",
+  "generated_at": "2026-12-28T21:03:41.700Z",
   "timezone": "Atlantic/Canary",
   "channel": {
     "name": "Archipiélago Vivo TV"
@@ -23752,6 +23752,49 @@
       "provider_supported_by_frontend": true,
       "playable": true,
       "schedulable": true
+    },
+    {
+      "media_id": "YT-rFQSgkKdiGM",
+      "provider": "youtube",
+      "provider_id": "rFQSgkKdiGM",
+      "provider_url": "https://www.youtube.com/watch?v=rFQSgkKdiGM",
+      "embed_url": "https://www.youtube.com/embed/rFQSgkKdiGM",
+      "youtube_id": "rFQSgkKdiGM",
+      "type": "entity",
+      "media_type": "profile",
+      "program_id": "archipielago-vivo",
+      "tv_description": "",
+      "display_description": "Presentación de La Pinochera. Cine Rural de Canarias",
+      "tags": [],
+      "channels": [
+        "general"
+      ],
+      "rights_status": "authorized",
+      "source": "ficha",
+      "status": "Activo",
+      "embeddable": true,
+      "privacy_status": "",
+      "title": "La Pinochera. Cine Rural de Canarias",
+      "description": "",
+      "channel_title": "La Madre Monte",
+      "thumbnail": "https://i.ytimg.com/vi/rFQSgkKdiGM/hqdefault.jpg",
+      "published_at": "",
+      "youtube_tags": "",
+      "duration_seconds": 115,
+      "youtube_license": "",
+      "metadata_updated_at": "2026-12-28T14:26:33.495Z",
+      "entity_id": "XXENATDK",
+      "entity_ids": [
+        "XXENATDK"
+      ],
+      "entity_relation_type": "map_profile",
+      "entity_created_at": "2026-12-28T14:26:33.495Z",
+      "is_new_entity": true,
+      "active": true,
+      "review_required": false,
+      "provider_supported_by_frontend": true,
+      "playable": true,
+      "schedulable": true
     }
   ],
   "schedule": [
@@ -25114,9 +25157,9 @@
         "fewest_historical_airs",
         "deterministic_entity_id"
       ],
-      "total_playable_entities": 10,
-      "total_playable_media": 10,
-      "total_duration_seconds": 1316,
+      "total_playable_entities": 11,
+      "total_playable_media": 11,
+      "total_duration_seconds": 1431,
       "current_full_cycle_hours": 12,
       "tiers": [
         {
@@ -25191,7 +25234,7 @@
     "PEGVALFW": {
       "entity_id": "PEGVALFW",
       "name": "Archipiélago Vivo",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=PEGVALFW",
+      "map_url": "https://archipielagovivo.org/map/?item=ZARGMSAN",
       "island": "Canarias",
       "municipality": "",
       "img": "https://img.archipielagovivo.org/PEGVALFW/logo.webp",
@@ -25202,7 +25245,7 @@
     "JFUKDKZZ": {
       "entity_id": "JFUKDKZZ",
       "name": "FRAGMENTOS",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=JFUKDKZZ",
+      "map_url": "https://archipielagovivo.org/map/?item=JFUKDKZZ",
       "island": "Fuerteventura",
       "municipality": "La Oliva",
       "img": "https://img.archipielagovivo.org/JFUKDKZZ/logo.webp",
@@ -25213,7 +25256,7 @@
     "FXZLRGJA": {
       "entity_id": "FXZLRGJA",
       "name": "Asociación El Carmen se Mueve",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=FXZLRGJA",
+      "map_url": "https://archipielagovivo.org/map/?item=FXZLRGJA",
       "island": "Tenerife",
       "municipality": "Arafo",
       "img": "https://img.archipielagovivo.org/FXZLRGJA/logo.webp",
@@ -25224,7 +25267,7 @@
     "WCPSPJUL": {
       "entity_id": "WCPSPJUL",
       "name": "Cohousing El Principio",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=WCPSPJUL",
+      "map_url": "https://archipielagovivo.org/map/?item=WCPSPJUL",
       "island": "Tenerife",
       "municipality": "",
       "img": "https://img.archipielagovivo.org/WCPSPJUL/logo.webp",
@@ -25235,7 +25278,7 @@
     "QGWRYNHC": {
       "entity_id": "QGWRYNHC",
       "name": "El Bosque Termófilo",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=QGWRYNHC",
+      "map_url": "https://archipielagovivo.org/map/?item=QGWRYNHC",
       "island": "Tenerife",
       "municipality": "Candelaria",
       "img": "https://img.archipielagovivo.org/QGWRYNHC/logo.webp",
@@ -25246,7 +25289,7 @@
     "MTWRKGUZ": {
       "entity_id": "MTWRKGUZ",
       "name": "VÍCTOR SEUS",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=MTWRKGUZ",
+      "map_url": "https://archipielagovivo.org/map/?item=MTWRKGUZ",
       "island": "Tenerife",
       "municipality": "",
       "img": "https://img.archipielagovivo.org/MTWRKGUZ/logo.webp",
@@ -25257,7 +25300,7 @@
     "NGMDUYNK": {
       "entity_id": "NGMDUYNK",
       "name": "Angeles Yanes",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=NGMDUYNK",
+      "map_url": "https://archipielagovivo.org/map/?item=NGMDUYNK",
       "island": "Tenerife",
       "municipality": "Tegueste",
       "img": "https://img.archipielagovivo.org/NGMDUYNK/logo.webp",
@@ -25268,7 +25311,7 @@
     "ZCDLDKPD": {
       "entity_id": "ZCDLDKPD",
       "name": "Huerto Solidario de Cáritas Diocesana de Tenerife",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=ZCDLDKPD",
+      "map_url": "https://archipielagovivo.org/map/?item=ZCDLDKPD",
       "island": "Tenerife",
       "municipality": "San Cristóbal de La Laguna",
       "img": "https://img.archipielagovivo.org/ZCDLDKPD/logo.webp",
@@ -25279,7 +25322,7 @@
     "JWXCMAKP": {
       "entity_id": "JWXCMAKP",
       "name": "Plastiman Canario",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=JWXCMAKP",
+      "map_url": "https://archipielagovivo.org/map/?item=JWXCMAKP",
       "island": "Gran Canaria",
       "municipality": "Telde",
       "img": "https://img.archipielagovivo.org/JWXCMAKP/logo.webp",
@@ -25290,7 +25333,7 @@
     "UHZBLALY": {
       "entity_id": "UHZBLALY",
       "name": "La Vereda MAYE",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=UHZBLALY",
+      "map_url": "https://archipielagovivo.org/map/?item=UHZBLALY",
       "island": "Tenerife",
       "municipality": "",
       "img": "https://img.archipielagovivo.org/UHZBLALY/logo.webp",
@@ -25301,7 +25344,7 @@
     "JSMMZTQN": {
       "entity_id": "JSMMZTQN",
       "name": "Juego del Palo Maho",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=JSMMZTQN",
+      "map_url": "https://archipielagovivo.org/map/?item=JSMMZTQN",
       "island": "Fuerteventura",
       "municipality": "Puerto del Rosario",
       "img": "https://img.archipielagovivo.org/JSMMZTQN/logo.webp",
@@ -25312,7 +25355,7 @@
     "SRXWGHJA": {
       "entity_id": "SRXWGHJA",
       "name": "Fundación Canaria Tamaimos",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=SRXWGHJA",
+      "map_url": "https://archipielagovivo.org/map/?item=SRXWGHJA",
       "island": "Canarias",
       "municipality": "",
       "img": "https://img.archipielagovivo.org/SRXWGHJA/logo.webp",
@@ -25323,7 +25366,7 @@
     "HMFJLEVA": {
       "entity_id": "HMFJLEVA",
       "name": "Coordinadora Fuerteventura Tiene Un Limite",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=HMFJLEVA",
+      "map_url": "https://archipielagovivo.org/map/?item=HMFJLEVA",
       "island": "Fuerteventura",
       "municipality": "",
       "img": "https://img.archipielagovivo.org/HMFJLEVA/logo.webp",
@@ -25334,7 +25377,7 @@
     "MUTUUUGK": {
       "entity_id": "MUTUUUGK",
       "name": "Finca Altavista",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=MUTUUUGK",
+      "map_url": "https://archipielagovivo.org/map/?item=MUTUUUGK",
       "island": "Tenerife",
       "municipality": "Arona",
       "img": "https://img.archipielagovivo.org/MUTUUUGK/logo.webp",
@@ -25345,7 +25388,7 @@
     "TXYCFTQD": {
       "entity_id": "TXYCFTQD",
       "name": "Iru",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=TXYCFTQD",
+      "map_url": "https://archipielagovivo.org/map/?item=TXYCFTQD",
       "island": "Tenerife",
       "municipality": "Fasnia",
       "img": "https://img.archipielagovivo.org/TXYCFTQD/logo.webp",
@@ -25356,7 +25399,7 @@
     "PXXUVUNB": {
       "entity_id": "PXXUVUNB",
       "name": "Cosecha Rescatada",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=PXXUVUNB",
+      "map_url": "https://archipielagovivo.org/map/?item=PXXUVUNB",
       "island": "Tenerife",
       "municipality": "Guía de Isora",
       "img": "https://img.archipielagovivo.org/PXXUVUNB/logo.webp",
@@ -25367,13 +25410,25 @@
     "JVBLTWKH": {
       "entity_id": "JVBLTWKH",
       "name": "Colectivo SINRABOGATO La Palma",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=JVBLTWKH",
+      "map_url": "https://archipielagovivo.org/map/?item=JVBLTWKH",
       "island": "La Palma",
       "municipality": "",
       "img": "https://img.archipielagovivo.org/JVBLTWKH/logo.webp",
       "status": "Activo",
       "source_updated_at": "2026-09-08T21:00:12.430Z",
       "synced_at": "2026-09-08T21:21:38.323Z"
+    },
+    "XXENATDK": {
+      "entity_id": "XXENATDK",
+      "name": "La Pinochera. Cine Rural de Canarias",
+      "map_url": "https://archipielagovivo.org/map/?item=XXENATDK",
+      "island": "Tenerife",
+      "municipality": "El Rosario",
+      "img": "https://bfgcnbqjlgwnepbtxpdk.supabase.co/storage/v1/object/public/item-images/XXENATDK/logo.png",
+      "status": "Activo",
+      "source": "ficha",
+      "source_updated_at": "2026-12-28T14:26:33.495Z",
+      "synced_at": "2026-12-28T14:26:33.495Z"
     }
   },
   "entity_media": [
@@ -25446,78 +25501,92 @@
       "relation_type": "map_profile",
       "is_primary": true,
       "status": "Activo"
+    },
+    {
+      "entity_id": "XXENATDK",
+      "media_id": "YT-rFQSgkKdiGM",
+      "relation_type": "map_profile",
+      "is_primary": true,
+      "status": "Activo"
     }
   ],
   "videos": {
     "KcPMjTu0Z3E": {
       "entity_id": "PEGVALFW",
       "name": "Archipiélago Vivo",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=PEGVALFW",
+      "map_url": "https://archipielagovivo.org/map/?item=ZARGMSAN",
       "img": "https://img.archipielagovivo.org/PEGVALFW/logo.webp",
       "date_created": "2026-08-16T16:56:38.375Z"
     },
     "94EwyulpD7s": {
       "entity_id": "JFUKDKZZ",
       "name": "FRAGMENTOS",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=JFUKDKZZ",
+      "map_url": "https://archipielagovivo.org/map/?item=JFUKDKZZ",
       "img": "https://img.archipielagovivo.org/JFUKDKZZ/logo.webp",
       "date_created": "2026-08-16T16:56:38.375Z"
     },
     "m4LyktnkN_I": {
       "entity_id": "FXZLRGJA",
       "name": "Asociación El Carmen se Mueve",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=FXZLRGJA",
+      "map_url": "https://archipielagovivo.org/map/?item=FXZLRGJA",
       "img": "https://img.archipielagovivo.org/FXZLRGJA/logo.webp",
       "date_created": "2026-08-16T16:56:38.375Z"
     },
     "CWc4qAtIvSE": {
       "entity_id": "JWXCMAKP",
       "name": "Plastiman Canario",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=JWXCMAKP",
+      "map_url": "https://archipielagovivo.org/map/?item=JWXCMAKP",
       "img": "https://img.archipielagovivo.org/JWXCMAKP/logo.webp",
       "date_created": "2026-08-17T00:38:19.539Z"
     },
     "0Vk69PfSAp4": {
       "entity_id": "UHZBLALY",
       "name": "La Vereda MAYE",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=UHZBLALY",
+      "map_url": "https://archipielagovivo.org/map/?item=UHZBLALY",
       "img": "https://img.archipielagovivo.org/UHZBLALY/logo.webp",
       "date_created": "2026-08-17T00:38:19.539Z"
     },
     "V6n8tc2E0hY": {
       "entity_id": "JSMMZTQN",
       "name": "Juego del Palo Maho",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=JSMMZTQN",
+      "map_url": "https://archipielagovivo.org/map/?item=JSMMZTQN",
       "img": "https://img.archipielagovivo.org/JSMMZTQN/logo.webp",
       "date_created": "2026-08-17T00:38:19.539Z"
     },
     "U-bIskL_k8g": {
       "entity_id": "SRXWGHJA",
       "name": "Fundación Canaria Tamaimos",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=SRXWGHJA",
+      "map_url": "https://archipielagovivo.org/map/?item=SRXWGHJA",
       "img": "https://img.archipielagovivo.org/SRXWGHJA/logo.webp",
       "date_created": "2026-08-20T05:44:44.611Z"
     },
     "ty9sZNmW9oc": {
       "entity_id": "MTWRKGUZ",
       "name": "VÍCTOR SEUS",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=MTWRKGUZ",
+      "map_url": "https://archipielagovivo.org/map/?item=MTWRKGUZ",
       "img": "https://img.archipielagovivo.org/MTWRKGUZ/logo.webp",
       "date_created": "2026-08-16T16:56:38.375Z"
     },
     "1uBCS6f33Oo": {
       "entity_id": "HMFJLEVA",
       "name": "Coordinadora Fuerteventura Tiene Un Limite",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=HMFJLEVA",
+      "map_url": "https://archipielagovivo.org/map/?item=HMFJLEVA",
       "img": "https://img.archipielagovivo.org/HMFJLEVA/logo.webp",
       "date_created": "2026-08-22T16:32:13.067Z"
     },
     "rxIUqnFjKnQ": {
       "entity_id": "JVBLTWKH",
       "name": "Colectivo SINRABOGATO La Palma",
-      "map_url": "https://umap.openstreetmap.fr/es/map/archipielago-vivo_1422295?feature=JVBLTWKH",
+      "map_url": "https://archipielagovivo.org/map/?item=JVBLTWKH",
       "img": "https://img.archipielagovivo.org/JVBLTWKH/logo.webp",
       "date_created": "2026-09-08T21:21:38.323Z"
+    },
+    "rFQSgkKdiGM": {
+      "entity_id": "XXENATDK",
+      "name": "La Pinochera. Cine Rural de Canarias",
+      "map_url": "https://archipielagovivo.org/map/?item=XXENATDK",
+      "img": "https://bfgcnbqjlgwnepbtxpdk.supabase.co/storage/v1/object/public/item-images/XXENATDK/logo.png",
+      "date_created": "2026-12-28T14:26:33.495Z"
     }
   },
   "conflicts": {},
