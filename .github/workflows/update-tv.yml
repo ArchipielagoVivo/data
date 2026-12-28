@@ -84,13 +84,16 @@ jobs:
           ITEMS_API_URL: "https://bfgcnbqjlgwnepbtxpdk.supabase.co"
           ITEMS_API_KEY: "sb_publishable_Iws1vCxP4I0qXSQhkMdElQ_wXD4DauW"
           # Mapa al que lleva el QR de cada ficha.
-          ITEMS_MAP_URL: "https://archipielagovivo.github.io/archipielagovivo-app/map/?id="
+          ITEMS_MAP_URL: "https://archipielagovivo.org/map/?item="
         run: |
           set -euo pipefail
 
           node scripts/add-item-videos.js \
             --feed .tmp/tv/new/feed.json \
             --previous tv/feed.json
+
+          # Las fichas que vienen de la hoja traen el enlace al mapa antiguo.
+          node scripts/update-map-links.js --feed .tmp/tv/new/feed.json
 
       - name: Compile TV schedule and editorial statistics
         shell: bash
